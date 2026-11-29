@@ -315,7 +315,9 @@ cuz the next one might not be worth it.
 
 Delivery notes: short pause after "Was it worth it?" before "Definitely." Read the last two lines as one sentence. The ending repeats "worth it" from the hook so the reel loops. If it runs long, cut "Not bad, right?" first.
 
-## Final caption (version 2, DRAFT 2026-11-22, matches script version 2)
+## Final caption: SUPERSEDED. The locked caption is in captions.md (locked 2026-11-29 in another session).
+
+## Old caption (version 2, DRAFT 2026-11-22, matches script version 2)
 Caption linter READY; humanizer 81.4 PASS; 1010/2200 chars; first line 122
 chars, shows in full; one ask = follow; 4 hashtags below the fold.
 Fixes the order (version 1 said the cellar tour was "after dinner"; the user

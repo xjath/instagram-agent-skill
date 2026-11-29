@@ -61,8 +61,8 @@ Price line, hotels: `💵 [N] nights: about $Y`
 
 ## Locked captions
 - Locked on 2026-11-29 (in the other session): Providence, Bulgari Hotel Tokyo,
-  Atomix, Banbo, Baccarat Hotel, Le Cinq, Bulgari Hotel Shanghai. The caption
-  texts themselves are NOT in the doc or in this repo yet.
+  Atomix, Banbo, Baccarat Hotel, Le Cinq, Bulgari Hotel Shanghai. Texts saved in `captions.md` (from the user's
+  "locked captions" doc, https://claude.ai/artifact/NSXeo6ZPZwuyJSPVK1wiHa).
 - Do not change a locked caption unless the user asks. When a caption is
   revised, show the full caption again.
 
