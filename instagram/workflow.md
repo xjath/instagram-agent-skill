@@ -71,6 +71,7 @@ happen on your phone or computer.
 - Claude can't hear audio; captions are the transcript.
 
 ## 7. Caption and cover (Claude, then you)
+- [ ] Follow `caption-framework.md` (the user's confirmed caption template, 2026-11-29).
 - [ ] `/ig-caption`: first line survives the "...more" cut, one ask, hashtags
       below the fold, then humanizer.
 - [ ] Cover: `[PRICE] [THING]. WORTH IT?`, text in the centre for the 3:4 grid crop.
