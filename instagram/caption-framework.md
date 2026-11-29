@@ -66,10 +66,10 @@ Price line, hotels: `💵 [N] nights: about $Y`
 - Do not change a locked caption unless the user asks. When a caption is
   revised, show the full caption again.
 
-## Open question
-- Floor numbers: the Bulgari notes say no floor numbers, but the locked Bulgari
-  Hotel Tokyo caption says "the 45th floor". Ask the user before using a floor
-  number in a new caption.
+## Settled (user, 2026-11-29)
+- Bulgari Hotel Tokyo "the 45th floor" and Banbo "about $140 a person" stay as
+  locked. Don't raise either again.
+- Floor numbers in NEW captions: still ask first.
 
 ## Checks
 - Before locking: caption linter READY, 9 of 9 checks; record the humanizer score.
